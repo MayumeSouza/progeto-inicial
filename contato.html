@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>  Página de Contato  </title>
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #dbe6f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            width: 350px;
+            box-shadow: 0px 0px 10px #aaa;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+
+        input {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border: 1px solid #949494;
+            border-radius: 5px;
+        }
+
+        button {
+            width: 100%;
+            margin-top: 20px;
+            padding: 10px;
+            background-color: #2341ee;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+
+        <div class="container">
+
+        <h2>Contato</h2>
+
+        <form>
+
+            <label for="nome">Nome completo:</label>
+            <input type="text" id="nome" name="nome" required>
+            <br> <br>
+            
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email" required>
+             <br> <br>
+
+            <label for="mensagem">Mensagem:</label>
+            <textarea type="check-box" id="" name="mensagem" 
+            required rows="4"></textarea>
+
+            <label for="senha">Senha:</label>
+            <input type="password" id="senha" name="senha" required>
+             <br> <br>
+
+            <label for="telefone">Telefone:</label>
+            <input type="tel" id="telefone" name="telefone">
+             <br> <br>
+            <button type="submit">Enviar</button>
+
+</head>
+</html>
